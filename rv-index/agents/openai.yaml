@@ -1,4 +1,4 @@
 interface:
   display_name: "Research Vault 检索技能"
-  short_description: "D:\\Learning\\Year5\\a\\ResearchVault 默认工作区技能"
-  default_prompt: "使用 $rv-index 作为 D:\\Learning\\Year5\\a\\ResearchVault 的默认技能，在判断依据不足之前先完成 Vault 检索。"
+  short_description: "仅限 Research 与 ResearchVault 目录树的检索技能"
+  default_prompt: "仅当当前项目位于 D:\\Learning\\Year5\\a\\Research 或 D:\\Learning\\Year5\\a\\ResearchVault 目录树时使用 $rv-index；通过路径检查后，再完成 Vault 检索。"
